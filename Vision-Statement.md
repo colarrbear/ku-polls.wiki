@@ -1,6 +1,6 @@
 # KU Polls Vision and Scope
 
-Author:  Chayakarn Hengsuwan
+Author:  Chayakarn Hengsuwan \
 Revised: 20-8-2024
 
 ## Background
