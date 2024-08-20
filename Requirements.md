@@ -1,5 +1,7 @@
 (to be completed)
 
+## Functional Requirements
+
 1. Users can view a list of all available polls.
 2. Poll questions are presented with multiple choice options, where respondents select one option. Each poll question can have an optional start and end date to define the polling period.
 3. If no start and end dates are specified for a poll, it remains open indefinitely.
@@ -9,4 +11,10 @@
 7. Poll questions are not visible to respondents before the designated start date.
 8. Anyone can view the results of a poll question after the start date, but only authorized users are allowed to vote.
 9. Voting access can be restricted to users with a KU login.
-10. The application is designed to be portable, with a simple installation procedure.
+
+## Non-functional Requirements
+
+1. The application is designed to be portable, with a simple installation procedure.
+2. Written in Python
+3. Uses the Django web framework
+
