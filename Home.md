@@ -1,5 +1,5 @@
-# KU polls project documents
+# KU polls project documents and software design documents
 
-* Vision and Scope
-* Requirements
-* Project Plan
+* [[Vision and Scope]]
+* [[Requirements]]
+* [[Project Plan]]
