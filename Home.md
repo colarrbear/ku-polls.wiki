@@ -1,5 +1,5 @@
 # KU polls project documents
 
-* Vision Statement
+* Vision and Scope
 * Requirements
 * Project Plan
