@@ -1,5 +1,3 @@
-(to be completed)
-
 # KU Polls Project Plan 
 
 Author:  Chayakarn Hengsuwan\
