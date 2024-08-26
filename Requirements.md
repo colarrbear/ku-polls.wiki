@@ -1,5 +1,3 @@
-(to be completed)
-
 ## Functional Requirements
 
 1. Users can view a list of all available polls.
