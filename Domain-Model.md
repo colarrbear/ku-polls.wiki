@@ -18,3 +18,7 @@ def votes(choice: Choice) -> int:
         """Return the total number of votes for a choice."""
         return Vote.objects.filter(choice=self).count()
 ```
+
+
+
+**User** and **Vote** can be used to count the number of votes for a given choice by calling the votes() method on a Choice object. This method returns the number of votes for the choice by filtering the Vote model for votes associated with the choice. The count of votes is then returned by the method.
