@@ -8,4 +8,13 @@ The domain model for the project includes four key entities:
 * **Choice:** The options provided for users to select from in response to a particular question.
 * **Vote:** The selection made by a user from the available choices for a specific question.
 
----
+
+## Iteration 3 Domain Model
+
+![domain diagram-4](https://github.com/user-attachments/assets/2495c732-ec76-4797-aaf6-affb9d6d2541)
+
+```
+def votes(choice: Choice) -> int:
+        """Return the total number of votes for a choice."""
+        return Vote.objects.filter(choice=self).count()
+```
