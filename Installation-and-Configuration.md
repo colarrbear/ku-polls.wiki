@@ -56,8 +56,8 @@
 
 8. Load initial data
    ```terminal
-   python manage.py loaddata data/polls-v2.json
-   (skip this line) python manage.py loaddata data/users.json
+   python manage.py loaddata data/polls-v3.json
+   python manage.py loaddata data/users.json
    ```
 
 9. Run test
