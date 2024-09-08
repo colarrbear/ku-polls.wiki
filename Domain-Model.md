@@ -11,7 +11,7 @@ The domain model for the project includes four key entities:
 
 ## Iteration 3 Domain Model
 
-![domain diagram-6](https://github.com/user-attachments/assets/e1ea8696-5b6c-4f70-b5c5-6bab8985cfa5)
+![domain diagram-7](https://github.com/user-attachments/assets/b7655854-de35-44f9-a1bc-b74befa4df3f)
 
 ```
 def votes(choice: Choice) -> int:
