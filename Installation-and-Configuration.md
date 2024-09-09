@@ -39,6 +39,10 @@
     print(get_random_secret_key())
     ``` 
 
+    ``` 
+    $n3b&cwrldqee&^_t#0s68f5z_xpwn!@-*!-$1bn9t83o=9t#n
+    ``` 
+
     On Linux/MacOS:
     ```terminal
     cp sample.env .env
