@@ -22,6 +22,10 @@
    ```
    On Windows:
    ```terminal
+   venv\Scripts\activate
+   ```
+
+   ```# this not work
    .venv\Scripts\activate.bat
    ```
 
