@@ -25,7 +25,8 @@
    venv\Scripts\activate
    ```
 
-   ```# this not work
+   ```terminal
+   # this not work
    .venv\Scripts\activate.bat
    ```
 
