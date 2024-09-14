@@ -1,28 +1,45 @@
 ## Goal
 
-Produce a high-quality, installable, and runnable polls application.
+Enhance the voting system by implementing user authentication, ensuring that each user can only vote once per poll, and improving the overall user experience. Each poll should shows previous selected choice if the visitor is authenticated (logged in).
 
 ## Milestone
 
-Release version 1.0.0 of the KU Polls application.
+1. Ensure users can log in and log out.
+2. Implement logic to restrict voting to one vote per user per poll.
+3. Update the UI to show previous votes and confirmation messages.
+4. Write unit tests to ensure all new features work as intended.
+
 
 ## Features
 
-1. Display all published polls sorted by date (newest to oldest)
-2. GitHub Actions for automated unit testing
-3. Improved documentation (README.md and Installation.md)
-4. Data fixtures for easy setup
-5. Code quality improvements
+1. User Authentication
+- Users must log in to submit or change their votes.
+- Visitors can log in and log out.
+2. Voting Restrictions
+- Each authenticated user can only cast one vote per poll.
+- Users can change their vote during the voting period.
+3. Vote Confirmation
+- Visual confirmation of votes submitted (e.g., a message indicating the vote has been recorded).
+4. Previous Vote Display
+When a user revisits a poll, their previous choice is pre-selected for easy reference.
+5. Consistent UI Design
+- A common base template for all poll pages, ensuring consistent header, footer, and CSS.
+6. Event Logging
+- Log important events such as logins, logouts, failed login attempts, and vote submissions.
+
+note (from previous iteration):
+- Anyone can view the list of polls and poll results (same as before)
+- [Log](https://cpske.github.io/ISP/assignment/ku-polls/iteration3#logging) important events: login, logout, failed login, and submitting a vote.
 
 ## Acceptance Criteria
 
-1. Functional poll listing with correct sorting
-2. Successful GitHub Action for automated testing
-3. Clear and accurate installation instructions
-4. Properly configured data fixtures
-5. Clean code passing flake8 checks
-6. Resolved peer review issues
-7. Tagged release (v1.0.0) on GitHub
+1. Users must be able to log in and log out successfully.
+2. Each user can only vote once per poll, and votes can be changed.
+3. Users receive confirmation messages upon voting.
+4. Previous votes are displayed when a user revisits a poll.
+5. The UI is consistent across all pages.
+6. All specified events are logged correctly with relevant details.
+7. Unit tests are written and pass successfully.
 
 ## Tasks
-See [Iteration 4 tasks](https://github.com/users/colarrbear/projects/1/views/5)
+See [Iteration 3 tasks](https://github.com/users/colarrbear/projects/1/views/3)
