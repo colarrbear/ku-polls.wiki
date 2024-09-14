@@ -25,3 +25,7 @@ Create a functional web application that displays poll questions and allows user
 5. Polls should only be visible from their set start date.
 6. Administrators should be able to add new polls or update existing ones.
 7. All poll data must be stored in a database.
+
+## Tasks
+
+See [Iteration 1 tasks](https://github.com/users/colarrbear/projects/1/views/1)
